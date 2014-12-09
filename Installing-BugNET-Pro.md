@@ -1,5 +1,3 @@
-# Installing BugNET Pro
-
 The BugNET Pro installation and source packages are available from www.bugnetproject.com/downloads after you have logged in to your account.
 
 ## Installing BugNET Pro
