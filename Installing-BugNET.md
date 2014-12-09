@@ -2,7 +2,7 @@
 
 
 There are three ways you can install BugNET. You can:
-* Install it using the Web Deployment Package.
+* Install it using the Web Deployment Package (Recommended)
 * Download the BugNET .zip file and install it as described in Manually Installing BugNET Using a zip file.
 * Download the BugNET source code and build BugNET from the command line or in Visual Studio.
 
