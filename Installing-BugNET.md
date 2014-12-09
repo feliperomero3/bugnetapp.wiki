@@ -1,12 +1,5 @@
 #Installing BugNET
 
-[#Requirements] 
-[#Downloading]
-[#Installing Using SQL Server Express]
-[#Installing Using SQL Server]
-[#Install using the Web Deployment Package]
-[#Upgrading]
-[#Alternate Installation Tutorial]
 
 There are three ways you can install BugNET. You can:
 * Install it using the Web Deployment Package.
@@ -108,6 +101,9 @@ When completed, you may log in with the admin user account.
 
 Username:	admin
 Password:	password
+
+
+***
 
 ## Upgrading
 
