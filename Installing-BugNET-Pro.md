@@ -44,6 +44,6 @@ When upgrading to BugNET Pro there are a number of web.config changes. Please us
 ## Permissions
 You application pool identity will require read and write permissions on the new *~/tempimages* folder.
 
-# Upgrading An Existing Instance of BugNET Pro
+## Upgrading An Existing Instance of BugNET Pro
 
 You can follow the same [Installing BugNET](installing-bugnet) process as usual to upgrade to BugNET Pro with a few one minor difference of getting the package from the bugnetproject.com website.
