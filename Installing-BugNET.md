@@ -23,8 +23,6 @@ To install BugNET via the web deployment package please refer to the following i
 
 Download the BugNET  .zip file from CodePlex. Select the X.X.XXX Install.zip file for the latest build of BugNET as shown in the following illustration:
 
-[image:Install_downloadzip.png]
-
 ## Installing Using SQL Server Express
 
 1. Extract the contents of the install package to a folder on your computer.
@@ -92,7 +90,8 @@ Password:	*password*
 
 Browse to the website using http://localhost/BugNet/Install/Install.aspx. The installation process will now start.
 
-[image:InstallationComplete.png]
+[[images/InstallationComplete.png]]
+
 
 When completed, you may log in with the admin user account.
 
