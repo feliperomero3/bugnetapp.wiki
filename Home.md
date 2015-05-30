@@ -5,7 +5,7 @@
 * [Creating Your First Project](creating-your-first-project)
 * [Configuring Email Notifications](configuring-email-notifications)
 * [Configure Receiving Email with POP3](configure-receiving-email)
-* [Configure Active Directory / Windows Authentication](configure-ad)
+* [Configure Active Directory / Windows Authentication](Configure-Active-Directory---Windows-Authentication)
 * [Configure Source Code Repository Integration](configure-source-code-integration)
 
 ## Documentation
