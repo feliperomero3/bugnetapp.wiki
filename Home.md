@@ -13,7 +13,7 @@
 * [Development Instructions](development-instructions) - how to get started developing or extending the project
 * [Architecture](architecture)- architecture and design of BugNET
 * [Customize](customize) - how to customize the theme, date format, logo and images
-* [Roadmap](roadmap) - A high level list of features included in previous releases and the features planned for next releases. For a detailed list of fixes and features see our [issue tracker roadmap](http://support.bugnetproject.com/Projects/Roadmap.aspx?pid=1).
+* [Roadmap](roadmap) - See the issues page on github
 * [Translate](translate) - how to contribute translations / localization to other languages
 
 ## Extensions & Addons
