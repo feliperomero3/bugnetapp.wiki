@@ -39,6 +39,8 @@ Search your web.config file for the globalization setting. You can then change t
 <globalization culture="en-US" uiCulture="en" requestEncoding="UTF-8"
 responseEncoding="UTF-8" fileEncoding="UTF-8" />
 ```
+List of culture codes
+https://msdn.microsoft.com/en-us/library/ee825488(v=cs.20).aspx 
 
 ## Customizing the HTML Editor Toolbars
 
