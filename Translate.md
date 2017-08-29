@@ -4,8 +4,8 @@ The easiest way to contribute is to create a fork of BugNET, copy all the resx f
 
 These are some tools to help the translation process:
 
-* http://www.zeta-resource-editor.com/index.html
-* http://resxtranslatorbing.codeplex.com/
+* [Zeta Resource Editor](http://www.zeta-resource-editor.com/index.html) (recommended)
+* [RESX Translator with Microsoft Translator](http://resxtranslatorbing.codeplex.com/)
 
 If you require assistance or find issues with translation you can post a issue with the [localization tag](https://github.com/dubeaud/bugnet/labels/localization).
 
